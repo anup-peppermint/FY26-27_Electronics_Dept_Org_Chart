@@ -10,7 +10,7 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      font-family: 'Segoe UI', Arial, sans-serif;
+      font-family: 'Avenir Next', 'Avenir', Arial, sans-serif;
       background: #C8D0D8;
       padding-bottom: 48px;
     }
@@ -25,11 +25,11 @@
     #topbar img   { height: 34px; }
     #topbar span  { flex: 1; font-size: 12.5px; color: #94A3B8; }
     #topbar button {
-      background: #00AEEF; color: #fff; border: none; border-radius: 5px;
+      background: #0fbbd8; color: #fff; border: none; border-radius: 5px;
       padding: 7px 22px; font-size: 12.5px; font-weight: 700;
       cursor: pointer; letter-spacing: 0.04em;
     }
-    #topbar button:hover { background: #0098D4; }
+    #topbar button:hover { background: #0aa8c2; }
 
     /* ── Slide base ──────────────────────────────────────── */
     .slide {
@@ -42,18 +42,18 @@
     /* ── Three-column header bar ─────────────────────────── */
     .hdr {
       position: absolute; top: 0; left: 0; right: 0; height: 52px;
-      background: #fff; border-bottom: 2.5px solid #00AEEF;
+      background: #fff; border-bottom: 2.5px solid #0fbbd8;
       display: flex; align-items: center; padding: 0 48px; z-index: 5;
     }
     .hdr img    { height: 39px; flex-shrink: 0; }
     .hdr-mid    {
       position: absolute; left: 50%; transform: translateX(-50%);
-      font-size: 12.5px; font-weight: 700; color: #4D4D4D;
+      font-size: 12.5px; font-weight: 700; color: #505050;
       letter-spacing: 0.04em; white-space: nowrap;
     }
     .hdr-fy     {
       margin-left: auto;
-      font-size: 12.5px; font-weight: 700; color: #00AEEF; letter-spacing: 0.09em;
+      font-size: 12.5px; font-weight: 700; color: #0fbbd8; letter-spacing: 0.09em;
     }
 
     /* ── Page number ─────────────────────────────────────── */
@@ -69,8 +69,8 @@
     .body.cozy { padding: 14px 40px 14px; }
 
     .body h1 {
-      font-size: 19px; color: #4D4D4D;
-      border-bottom: 2px solid #00AEEF; padding-bottom: 6px;
+      font-size: 19px; color: #505050;
+      border-bottom: 2px solid #0fbbd8; padding-bottom: 6px;
       margin-bottom: 11px; flex-shrink: 0;
     }
     .body.wide h1  { font-size: 14px; padding-bottom: 4px; margin-bottom: 5px; }
@@ -103,7 +103,7 @@
     /* ── Tables ──────────────────────────────────────────── */
     table { width: 100%; border-collapse: collapse; font-size: 11px; flex-shrink: 0; }
     th {
-      background: #00AEEF; color: #fff;
+      background: #0fbbd8; color: #fff;
       padding: 7px 10px; text-align: left; font-weight: 600;
     }
     td {
@@ -121,16 +121,16 @@
       display: inline-block; padding: 2px 8px;
       border-radius: 4px; font-size: 10px; font-weight: 600; margin: 0 2px;
     }
-    .b-dark  { background:#4D4D4D; color:#fff; }
-    .b-teal  { background:#00AEEF; color:#fff; }
+    .b-dark  { background:#505050; color:#fff; }
+    .b-teal  { background:#0fbbd8; color:#fff; }
     .b-dteal { background:#0080BF; color:#fff; }
     .b-lteal { background:#E0F4FD; color:#005F87; border:1px solid #4DC8F5; }
-    .b-plan  { background:#EFEFEF; color:#4D4D4D; border:1px solid #C9C9C9; }
-    .b-cslt  { background:#F0FAFE; color:#0080BF; border:1px solid #00AEEF; }
+    .b-plan  { background:#EFEFEF; color:#505050; border:1px solid #C9C9C9; }
+    .b-cslt  { background:#F0FAFE; color:#0080BF; border:1px solid #0fbbd8; }
 
     /* ── Callout ─────────────────────────────────────────── */
     .callout {
-      border-left: 4px solid #00AEEF; background: #F0FAFE; color: #005F87;
+      border-left: 4px solid #0fbbd8; background: #F0FAFE; color: #005F87;
       padding: 6px 14px; margin-top: 9px; font-size: 10.5px;
       border-radius: 0 5px 5px 0; flex-shrink: 0; line-height: 1.5;
     }
@@ -139,40 +139,40 @@
     .slide.title-slide {
       display: flex; flex-direction: column;
       align-items: center; justify-content: center;
-      border-top: 6px solid #00AEEF;
+      border-top: 6px solid #0fbbd8;
     }
     .tlogo   { height: 62px; margin-bottom: 34px; }
     .title-slide h1 {
-      font-size: 46px; color: #00AEEF; text-align: center;
+      font-size: 46px; color: #0fbbd8; text-align: center;
       line-height: 1.15; border: none; padding: 0; margin: 0;
     }
-    .tdiv { width: 220px; height: 3px; background: linear-gradient(90deg,#00AEEF,#4DC8F5); margin: 22px auto; }
+    .tdiv { width: 220px; height: 3px; background: linear-gradient(90deg,#0fbbd8,#4DC8F5); margin: 22px auto; }
     .tsub { font-size: 16px; color: #6B7280; font-weight: 300; }
-    .tfy  { margin-top: 20px; font-size: 23px; font-weight: 700; color: #4D4D4D; letter-spacing: 0.07em; }
+    .tfy  { margin-top: 20px; font-size: 23px; font-weight: 700; color: #505050; letter-spacing: 0.07em; }
 
     /* ── Closing slide ───────────────────────────────────── */
     .slide.close-slide {
       display: flex; flex-direction: column;
       align-items: center; justify-content: center;
-      border-bottom: 6px solid #00AEEF;
+      border-bottom: 6px solid #0fbbd8;
     }
-    .close-slide h1 { font-size: 38px; color: #00AEEF; border: none; padding: 0; margin: 0; text-align: center; }
-    .cdiv { width: 180px; height: 3px; background: linear-gradient(90deg,#00AEEF,#4DC8F5); margin: 20px auto; }
+    .close-slide h1 { font-size: 38px; color: #0fbbd8; border: none; padding: 0; margin: 0; text-align: center; }
+    .cdiv { width: 180px; height: 3px; background: linear-gradient(90deg,#0fbbd8,#4DC8F5); margin: 20px auto; }
     .close-slide p   { font-size: 14px; color: #6B7280; text-align: center; }
     .close-slide img { height: 36px; margin-top: 28px; }
 
     /* ── Custom HTML Gantt ───────────────────────────────── */
     .gantt-wrap { flex:1; min-height:0; display:flex; flex-direction:column; overflow:hidden; }
-    .gantt-hdr  { display:flex; align-items:stretch; height:22px; border-bottom:2px solid #00AEEF; flex-shrink:0; background:#F0F9FF; }
-    .gantt-lbl-head { width:170px; flex-shrink:0; display:flex; align-items:center; font-size:9px; font-weight:700; color:#6B7280; padding-left:6px; border-right:1px solid #BFDBFE; }
+    .gantt-hdr  { display:flex; align-items:stretch; height:26px; border-bottom:2px solid #0fbbd8; flex-shrink:0; background:#F0F9FF; }
+    .gantt-lbl-head { width:185px; flex-shrink:0; display:flex; align-items:center; font-size:11px; font-weight:700; color:#6B7280; padding-left:8px; border-right:1px solid #BFDBFE; }
     .gantt-months { flex:1; position:relative; }
-    .gantt-months span { position:absolute; top:50%; transform:translateY(-50%) translateX(-50%); font-size:9.5px; font-weight:700; color:#4D4D4D; pointer-events:none; }
+    .gantt-months span { position:absolute; top:50%; transform:translateY(-50%) translateX(-50%); font-size:11px; font-weight:700; color:#505050; pointer-events:none; }
     .gantt-rows { flex:1; min-height:0; overflow:hidden; display:flex; flex-direction:column; }
     .g-sec { display:flex; align-items:center; height:16px; flex-shrink:0; background:#EBF7FD; border-top:1px solid #BFDBFE; }
-    .g-sec-name { width:170px; flex-shrink:0; padding-left:6px; font-size:9px; font-weight:800; color:#005F87; border-right:1px solid #BFDBFE; height:100%; display:flex; align-items:center; }
+    .g-sec-name { width:185px; flex-shrink:0; padding-left:8px; font-size:11px; font-weight:800; color:#005F87; border-right:1px solid #BFDBFE; height:100%; display:flex; align-items:center; }
     .g-sep  { flex:1; height:100%; background:#EBF7FD; }
-    .g-row  { display:flex; align-items:center; height:20px; flex-shrink:0; border-bottom:1px solid #F3F4F6; }
-    .g-task { width:170px; flex-shrink:0; padding-left:14px; font-size:8.5px; color:#6B7280; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; border-right:1px solid #E5E7EB; height:100%; display:flex; align-items:center; }
+    .g-row  { display:flex; align-items:center; height:22px; flex-shrink:0; border-bottom:1px solid #F3F4F6; }
+    .g-task { width:185px; flex-shrink:0; padding-left:16px; font-size:10px; color:#6B7280; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; border-right:1px solid #E5E7EB; height:100%; display:flex; align-items:center; }
     .g-track {
       flex:1; position:relative; height:100%;
       background-image:
@@ -185,11 +185,11 @@
         linear-gradient(to right,transparent calc(78.1% - 0.5px),#DBF0F9 calc(78.1% - 0.5px),#DBF0F9 calc(78.1% + 0.5px),transparent calc(78.1% + 0.5px)),
         linear-gradient(to right,transparent calc(89.1% - 0.5px),#DBF0F9 calc(89.1% - 0.5px),#DBF0F9 calc(89.1% + 0.5px),transparent calc(89.1% + 0.5px));
     }
-    .g-bar    { position:absolute; top:3px; bottom:3px; border-radius:3px; display:flex; align-items:center; overflow:hidden; }
+    .g-bar    { position:absolute; top:2px; bottom:2px; border-radius:3px; display:flex; align-items:center; overflow:hidden; }
     .g-done   { background:#94A3B8; }
-    .g-active { background:#00AEEF; box-shadow:0 0 0 1px #0098D4; }
+    .g-active { background:#0fbbd8; box-shadow:0 0 0 1px #0aa8c2; }
     .g-plan   { background:#BAE6FD; border:1px solid #7DD3FC; }
-    .bar-lbl  { font-size:8px; font-weight:700; white-space:nowrap; padding:0 6px; overflow:hidden; text-overflow:ellipsis; pointer-events:none; flex-shrink:0; }
+    .bar-lbl  { font-size:9px; font-weight:700; white-space:nowrap; padding:0 6px; overflow:hidden; text-overflow:ellipsis; pointer-events:none; flex-shrink:0; }
     .g-done   .bar-lbl { color:#fff; }
     .g-active .bar-lbl { color:#fff; text-shadow:0 0 4px rgba(0,0,0,.25); }
     .g-plan   .bar-lbl { color:#005F87; }
@@ -201,26 +201,26 @@
     .two-col   { display:flex; gap:16px; flex:1; min-height:0; overflow:hidden; }
     .two-col-l { flex:0 0 57%; display:flex; flex-direction:column; overflow:hidden; }
     .two-col-r { flex:1; display:flex; flex-direction:column; gap:8px; overflow:hidden; }
-    .sec-label { font-size:10px; font-weight:700; color:#005F87; border-left:3px solid #00AEEF; padding-left:7px; margin-bottom:5px; flex-shrink:0; }
+    .sec-label { font-size:10px; font-weight:700; color:#005F87; border-left:3px solid #0fbbd8; padding-left:7px; margin-bottom:5px; flex-shrink:0; }
 
     /* ── HTML Org Chart ──────────────────────────────────── */
     .oc { display:flex; flex-direction:column; flex:1; min-height:0; gap:5px; }
 
     .oc-anup {
       flex-shrink:0; display:flex; align-items:center; gap:24px;
-      background:#2D3748; border-left:5px solid #00AEEF; border-radius:7px;
+      background:#2D3748; border-left:5px solid #0fbbd8; border-radius:7px;
       padding:14px 22px; color:#F8FAFC;
     }
     .anup-name  { font-size:24px; font-weight:800; color:#fff; white-space:nowrap; }
-    .anup-badge { font-size:10px; font-weight:700; color:#00AEEF; text-transform:uppercase; letter-spacing:.08em; margin-top:3px; }
+    .anup-badge { font-size:10px; font-weight:700; color:#0fbbd8; text-transform:uppercase; letter-spacing:.08em; margin-top:3px; }
     .anup-mid   { flex:1; }
     .anup-role  { display:block; font-size:14px; font-weight:600; color:#E2E8F0; }
     .anup-sub   { display:block; font-size:11.5px; color:#94A3B8; margin-top:3px; }
     .lv { font-size:9px; font-weight:700; padding:2px 7px; border-radius:3px; white-space:nowrap; }
-    .lv-head { background:#00AEEF; color:#fff; }
+    .lv-head { background:#0fbbd8; color:#fff; }
 
     .oc-bridge {
-      flex-shrink:0; height:32px; display:flex; align-items:flex-end;
+      flex-shrink:0; height:6px; display:flex; align-items:flex-end;
       padding:0 4px; position:relative;
     }
     .oc-bridge::after {
@@ -244,7 +244,7 @@
 
     .col-hdr { font-size:11.5px; font-weight:800; text-transform:uppercase; letter-spacing:.07em; padding-bottom:5px; margin-bottom:2px; flex-shrink:0; }
     .core-col .col-hdr { color:#005F87; border-bottom:1.5px solid #38B6D8; }
-    .app-col  .col-hdr { color:#4D4D4D; border-bottom:1.5px solid #A8B2BE; }
+    .app-col  .col-hdr { color:#505050; border-bottom:1.5px solid #A8B2BE; }
     .cslt-col .col-hdr { color:#4338CA; border-bottom:1.5px dashed #A5B4FC; text-align:center; }
 
     .pc { border-radius:5px; padding:9px 11px; border-left:3px solid transparent; flex-shrink:0; }
@@ -254,19 +254,19 @@
     .pc .pc-role{ font-size:11px; color:#6B7280; margin-top:3px; }
     .pc .pc-desc{ font-size:10px; color:#9CA3AF; margin-top:2px; }
 
-    .pc.core  { background:#E0F4FD; border-left-color:#00AEEF; }
+    .pc.core  { background:#E0F4FD; border-left-color:#0fbbd8; }
     .pc.core  .pc-name { color:#005F87; }
     .pc.core  .pc-lv   { background:#BAE6FD; color:#005F87; }
     .pc.app-l { background:#E8E8E8; border-left-color:#888; }
     .pc.app-l .pc-name { color:#333; }
-    .pc.app-l .pc-lv   { background:#DCDCDC; color:#4D4D4D; }
+    .pc.app-l .pc-lv   { background:#DCDCDC; color:#505050; }
     .pc.app   { background:#F2F2F2; border-left-color:#C0C0C0; }
-    .pc.app   .pc-name { color:#4D4D4D; }
+    .pc.app   .pc-name { color:#505050; }
     .pc.app   .pc-lv   { background:#E4E4E4; color:#555; }
     .pc.hire  { background:#EBF7FD; border-left-color:#4DC8F5; }
     .pc.hire  .pc-name { color:#005F87; }
     .pc.hire  .pc-lv   { background:#D0EEFA; color:#005F87; }
-    .pc.cslt  { background:#E8F6FD; border-left-color:#00AEEF; }
+    .pc.cslt  { background:#E8F6FD; border-left-color:#0fbbd8; }
     .pc.cslt  .pc-name { color:#0080BF; }
     .pc.cslt  .pc-lv   { background:#CCEEFA; color:#0080BF; border:1px solid #7DD3FC; }
     .pc.plan  { background:#EFEFEF; border-left-color:#C9C9C9; border-style:dashed; }
@@ -300,11 +300,12 @@
     .roadmap-tbl tr:nth-child(even) td { background:#EEF2FF; }
 
     /* ── Print / PDF ─────────────────────────────────────── */
+    @page { size: 1280px 720px; margin: 0; }
     @media print {
       body { background: none; padding: 0; }
       #topbar { display: none !important; }
       .slide {
-        width: 100%; height: 100vh; margin: 0 !important;
+        width: 1280px; height: 720px; margin: 0 !important;
         box-shadow: none !important;
         page-break-after: always; break-after: page;
       }
@@ -345,7 +346,7 @@
       <div style="display:flex; gap:7px; flex-shrink:0">
 
         <!-- Anup -->
-        <div class="oc-anup" style="flex:1; background:#EEF2F7; border-left-color:#00AEEF; padding:8px 18px;">
+        <div class="oc-anup" style="flex:1; background:#EEF2F7; border-left-color:#0fbbd8; padding:8px 18px;">
           <div style="padding-right:16px; border-right:1.5px solid #C5D2E0">
             <div class="anup-name" style="font-size:20px; color:#1E3A5F;">Anup</div>
             <div class="anup-badge" style="color:#0080BF;">Head of Electronics &nbsp;·&nbsp; L5</div>
@@ -454,7 +455,7 @@
         <div class="oc-col app-col" style="justify-content:flex-start; gap:5px;">
           <div class="col-hdr" style="border-bottom:none;">◈&nbsp; Product &amp; Application</div>
           <!-- Department functions -->
-          <div style="font-size:10px; color:#6B7280; margin-bottom:5px; flex-shrink:0; border-bottom:1.5px solid #D1D5DB; padding-bottom:5px;">Product Dev &amp; Value Engineering &nbsp;&middot;&nbsp; BOM, Console &amp; Systems Integration &nbsp;&middot;&nbsp; Component Lifecycle, EOL &amp; Supply Chain Resilience &nbsp;&middot;&nbsp; Production Release Coordination, TechOps Troubleshooting Manuals, Electronics Components QC Strategy</div>
+          <div style="font-size:10px; color:#6B7280; margin-bottom:5px; flex-shrink:0; border-bottom:1.5px solid #D1D5DB; padding-bottom:5px;">Product Dev &amp; Value Engineering &nbsp;&middot;&nbsp; BOM, Console &amp; Systems Integration &nbsp;&middot;&nbsp; Component Lifecycle, EOL &amp; Supply Chain Resilience &nbsp;&middot;&nbsp; Production Release Coordination &nbsp;&middot;&nbsp; TechOps Troubleshooting Manuals &nbsp;&middot;&nbsp; Electronics Components QC Strategy &nbsp;&middot;&nbsp; New Vendor Development</div>
 
           <!-- L4 Altaf — full width -->
           <div class="pc app-l" style="width:100%">
@@ -466,7 +467,7 @@
           </div>
 
           <!-- L2 Dipak — RIGHT justified -->
-          <div class="pc app" style="margin-left:auto; width:65%">
+          <div class="pc app" style="margin-left:auto; width:88%">
             <div class="pc-top">
               <span class="pc-name">Dipak</span>
               <span class="pc-lv">EDE-2 &nbsp;·&nbsp; L2</span>
@@ -509,6 +510,18 @@
               <div class="pc-role">PCB Layout &amp; Console Support</div>
             </div>
           </div>
+
+          <!-- Planned Expansion divider -->
+          <div style="font-size:9px; font-weight:800; color:#9CA3AF; text-transform:uppercase; letter-spacing:.07em; border-top:1.5px dashed #D1D5DB; padding-top:5px; margin-top:5px; flex-shrink:0;">◆&nbsp; Planned Expansion</div>
+
+          <!-- Sr Engineer L3 — planned -->
+          <div class="pc plan" style="flex-shrink:0; width:50%;">
+            <div class="pc-top">
+              <span class="pc-name">Sr Engineer &#9733;</span>
+              <span class="pc-lv">◆ L3 &nbsp;·&nbsp; Q3 2026</span>
+            </div>
+            <div class="pc-role">Product Development</div>
+          </div>
         </div>
 
         <!-- DESIGN PARTNERS & CONSULTANTS -->
@@ -543,6 +556,16 @@
             <div class="pc-role">IoT Platform &amp; Connectivity</div>
           </div>
 
+          <!-- Qualcomm -->
+          <div class="pc cslt">
+            <div class="pc-top">
+              <span class="pc-name">Qualcomm</span>
+              <span class="pc-lv">Partner &#9670;</span>
+            </div>
+            <div class="pc-role">Embedded Edge Computing</div>
+            <div class="pc-desc">DragonWing SOM &nbsp;&middot;&nbsp; AI Edge &nbsp;&middot;&nbsp; Wireless</div>
+          </div>
+
           <!-- Future Expansion divider -->
           <div style="font-size:9.5px; font-weight:800; color:#6366F1; text-transform:uppercase; letter-spacing:.07em; border-top:1.5px dashed #A5B4FC; padding-top:6px; margin-top:auto; flex-shrink:0;">◆&nbsp; Future Expansion</div>
 
@@ -574,12 +597,12 @@
     </div>
 
   </div>
-  <span class="pg">1 / 3</span>
+  <span class="pg">1 / 4</span>
 </section>
 
 
 <!-- ══════════════════════════════════════════════════════════════════════
-     SLIDE 3  ·  Project Gantt
+     SLIDE 2  ·  Project Roadmap — Part 1
 ════════════════════════════════════════════════════════════════════════ -->
 <section class="slide">
   <div class="hdr">
@@ -588,66 +611,101 @@
     <span class="hdr-fy">FY 26 / 27</span>
   </div>
   <div class="body wide">
-    <h1>Projects &mdash; FY 2026 / 2027</h1>
+    <h1>Projects &mdash; FY 2026 / 2027 &nbsp;<span style="font-size:11px;font-weight:400;color:#9CA3AF;">(1 of 2)</span></h1>
     <div class="gantt-wrap">
-      <!-- Month header -->
       <div class="gantt-hdr">
         <div class="gantt-lbl-head">Project / Activity</div>
         <div class="gantt-months">
-          <span style="left:0%">Apr</span>
-          <span style="left:10.9%">May</span>
-          <span style="left:22.3%">Jun</span>
-          <span style="left:33.2%">Jul</span>
-          <span style="left:44.5%">Aug</span>
-          <span style="left:55.8%">Sep</span>
-          <span style="left:66.8%">Oct</span>
-          <span style="left:78.1%">Nov</span>
-          <span style="left:89.1%">Dec</span>
+          <span style="left:0%">Apr</span><span style="left:10.9%">May</span><span style="left:22.3%">Jun</span><span style="left:33.2%">Jul</span><span style="left:44.5%">Aug</span><span style="left:55.8%">Sep</span><span style="left:66.8%">Oct</span><span style="left:78.1%">Nov</span><span style="left:89.1%">Dec</span>
         </div>
       </div>
-      <!-- Task rows -->
       <div class="gantt-rows">
         <div class="g-sec"><div class="g-sec-name">SD20-Gen3</div><div class="g-sep"></div></div>
         <div class="g-row"><div class="g-task">Production Release</div><div class="g-track"><div class="g-bar g-done" style="left:0%;width:21.9%"><span class="bar-lbl">Altaf + Dipak</span></div></div></div>
         <div class="g-row"><div class="g-task">V6 Board Testing &amp; Setup</div><div class="g-track"><div class="g-bar g-done" style="left:10.9%;width:20.5%"><span class="bar-lbl">Sumit + Sahil</span></div></div></div>
-        <div class="g-row"><div class="g-task">Vendor Training</div><div class="g-track"><div class="g-bar g-active" style="left:31.4%;width:6.9%"><span class="bar-lbl">Altaf+Dipak</span></div></div></div>
+        <div class="g-row"><div class="g-task">Vendor Training</div><div class="g-track"><div class="g-bar g-active" style="left:31.4%;width:6.9%"><span class="bar-lbl">Altaf + Dipak</span></div></div></div>
         <div class="g-row"><div class="g-task">Value Engineering Phase 2</div><div class="g-track"><div class="g-bar g-plan" style="left:22.3%;width:33.2%"><span class="bar-lbl">Altaf + EDE-1</span></div></div></div>
         <div class="g-row"><div class="g-task">Docking Station</div><div class="g-track"><div class="g-bar g-plan" style="left:27.8%;width:16.7%"><span class="bar-lbl">Altaf + EDE-1</span></div></div></div>
+        <div class="g-row"><div class="g-task">Firmware App</div><div class="g-track"><div class="g-bar g-plan" style="left:22.3%;width:11.3%"><span class="bar-lbl">Anup + Purva</span></div></div></div>
+        <div class="g-sec"><div class="g-sec-name">Docking Station</div><div class="g-sep"></div></div>
+        <div class="g-row"><div class="g-task">HW Design &amp; Build · V1.3</div><div class="g-track"><div class="g-bar g-plan" style="left:22.3%;width:22.2%"><span class="bar-lbl">Sumit + Sahil</span></div></div></div>
+        <div class="g-row"><div class="g-task">Firmware</div><div class="g-track"><div class="g-bar g-plan" style="left:22.3%;width:22.2%"><span class="bar-lbl">Sumit + Sahil</span></div></div></div>
         <div class="g-sec"><div class="g-sec-name">UAMR V5</div><div class="g-sep"></div></div>
         <div class="g-row"><div class="g-task">Skateboard Arch &amp; BOM</div><div class="g-track"><div class="g-bar g-active" style="left:10.9%;width:21.9%"><span class="bar-lbl">Sumit + Sahil</span></div></div></div>
         <div class="g-row"><div class="g-task">Firmware Development</div><div class="g-track"><div class="g-bar g-plan" style="left:22.3%;width:21.9%"><span class="bar-lbl">Purva + Sahil</span></div></div></div>
+        <div class="g-row"><div class="g-task">Firmware App</div><div class="g-track"><div class="g-bar g-plan" style="left:33.2%;width:11.3%"><span class="bar-lbl">Purva + Prachi</span></div></div></div>
         <div class="g-sec"><div class="g-sec-name">UAMR 350</div><div class="g-sep"></div></div>
         <div class="g-row"><div class="g-task">Skateboard Architecture</div><div class="g-track"><div class="g-bar g-plan" style="left:22.3%;width:21.9%"><span class="bar-lbl">Dipak + EDE-1</span></div></div></div>
         <div class="g-row"><div class="g-task">ISO 3691-4 Phase 2</div><div class="g-track"><div class="g-bar g-plan" style="left:33.2%;width:33.2%"><span class="bar-lbl">Dipak + Sumit</span></div></div></div>
         <div class="g-sec"><div class="g-sec-name">V6 Firmware</div><div class="g-sep"></div></div>
-        <div class="g-row"><div class="g-task">Architecture &amp; RTOS</div><div class="g-track"><div class="g-bar g-active" style="left:10.9%;width:21.9%"><span class="bar-lbl">Anup + Purva</span></div></div></div>
-        <div class="g-row"><div class="g-task">Components &amp; Improvements</div><div class="g-track"><div class="g-bar g-plan" style="left:22.3%;width:33.2%"><span class="bar-lbl">Anup + Purva</span></div></div></div>
+        <div class="g-row"><div class="g-task">Architecture, RTOS, V6 Integration</div><div class="g-track"><div class="g-bar g-active" style="left:10.9%;width:21.9%"><span class="bar-lbl">Anup + Purva</span></div></div></div>
+        <div class="g-row"><div class="g-task">Components</div><div class="g-track"><div class="g-bar g-plan" style="left:22.3%;width:11.3%"><span class="bar-lbl">Anup + Purva</span></div><div class="g-bar g-plan" style="left:33.2%;width:22.2%"><span class="bar-lbl">Purva + EDE-1</span></div></div></div>
+        <div class="g-row"><div class="g-task">Frameworks</div><div class="g-track"><div class="g-bar g-plan" style="left:22.3%;width:11.3%"><span class="bar-lbl">Purva + Prachi</span></div><div class="g-bar g-plan" style="left:33.2%;width:22.2%"><span class="bar-lbl">Purva + EDE-1</span></div></div></div>
+        <div class="g-row"><div class="g-task">Companion Apps</div><div class="g-track"><div class="g-bar g-plan" style="left:22.3%;width:22.2%"><span class="bar-lbl">EDE-1 + Intern</span></div></div></div>
+        <div class="g-row"><div class="g-task">Feature Req. &amp; Improvements</div><div class="g-track"><div class="g-bar g-plan" style="left:44.5%;width:22.3%"><span class="bar-lbl">Purva + EDE-1</span></div></div></div>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:5px;">
+      <span style="display:inline-block;width:14px;height:8px;background:#94A3B8;border-radius:2px;vertical-align:middle;margin-right:3px"></span>Done &nbsp;
+      <span style="display:inline-block;width:14px;height:8px;background:#0fbbd8;border-radius:2px;vertical-align:middle;margin-right:3px"></span>Active &nbsp;
+      <span style="display:inline-block;width:14px;height:8px;background:#BAE6FD;border:1px solid #7DD3FC;border-radius:2px;vertical-align:middle;margin-right:3px"></span>Planned &nbsp;&nbsp;&middot;&nbsp;&nbsp; Continued on next page
+    </div>
+  </div>
+  <span class="pg">2 / 4</span>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     SLIDE 3  ·  Project Roadmap — Part 2
+════════════════════════════════════════════════════════════════════════ -->
+<section class="slide">
+  <div class="hdr">
+    <img src="./Data/peppermint_robotics.png" alt="">
+    <span class="hdr-mid">Electronics Department Org Chart</span>
+    <span class="hdr-fy">FY 26 / 27</span>
+  </div>
+  <div class="body wide">
+    <h1>Projects &mdash; FY 2026 / 2027 &nbsp;<span style="font-size:11px;font-weight:400;color:#9CA3AF;">(2 of 2)</span></h1>
+    <div class="gantt-wrap">
+      <div class="gantt-hdr">
+        <div class="gantt-lbl-head">Project / Activity</div>
+        <div class="gantt-months">
+          <span style="left:0%">Apr</span><span style="left:10.9%">May</span><span style="left:22.3%">Jun</span><span style="left:33.2%">Jul</span><span style="left:44.5%">Aug</span><span style="left:55.8%">Sep</span><span style="left:66.8%">Oct</span><span style="left:78.1%">Nov</span><span style="left:89.1%">Dec</span>
+        </div>
+      </div>
+      <div class="gantt-rows">
         <div class="g-sec"><div class="g-sec-name">Powerhub 2.0</div><div class="g-sep"></div></div>
-        <div class="g-row"><div class="g-task">Finalise Specification</div><div class="g-track"><div class="g-bar g-done" style="left:10.9%;width:11%"><span class="bar-lbl">Anup+Singa</span></div></div></div>
+        <div class="g-row"><div class="g-task">Finalise Specification</div><div class="g-track"><div class="g-bar g-done" style="left:10.9%;width:11%"><span class="bar-lbl">Anup + Singa</span></div></div></div>
         <div class="g-row"><div class="g-task">Validation &amp; Proto</div><div class="g-track"><div class="g-bar g-plan" style="left:44.5%;width:21.9%"><span class="bar-lbl">Nest Group</span></div></div></div>
+        <div class="g-row"><div class="g-task">Firmware</div><div class="g-track"><div class="g-bar g-plan" style="left:55.8%;width:22.3%"><span class="bar-lbl">Sumit + Sahil</span></div></div></div>
         <div class="g-row"><div class="g-task">Manufacturing Transfer</div><div class="g-track"><div class="g-bar g-plan" style="left:55.8%;width:32.9%"><span class="bar-lbl">TBD</span></div></div></div>
         <div class="g-sec"><div class="g-sec-name">LR600 &amp; LR1200</div><div class="g-sep"></div></div>
         <div class="g-row"><div class="g-task">Phase 1 &mdash; HW &amp; Safety</div><div class="g-track"><div class="g-bar g-done" style="left:0%;width:10.9%"><span class="bar-lbl">Sumit</span></div></div></div>
         <div class="g-row"><div class="g-task">Functional Safety Phase 2</div><div class="g-track"><div class="g-bar g-plan" style="left:33.2%;width:22.3%"><span class="bar-lbl">Sumit</span></div></div></div>
-        <div class="g-row"><div class="g-task">JBD Battery Testing</div><div class="g-track"><div class="g-bar g-plan" style="left:33.2%;width:33.2%"><span class="bar-lbl">TBD</span></div></div></div>
+        <div class="g-row"><div class="g-task">JBD Battery Testing</div><div class="g-track"><div class="g-bar g-plan" style="left:22.3%;width:11.3%"><span class="bar-lbl">EDE-1</span></div></div></div>
         <div class="g-sec"><div class="g-sec-name">Charger &amp; Booster</div><div class="g-sep"></div></div>
         <div class="g-row"><div class="g-task">Development</div><div class="g-track"><div class="g-bar g-plan" style="left:33.2%;width:11%"><span class="bar-lbl">Sahil</span></div></div></div>
         <div class="g-sec"><div class="g-sec-name">SD45-Gen3</div><div class="g-sep"></div></div>
         <div class="g-row"><div class="g-task">Concept, BOM &amp; Layout</div><div class="g-track"><div class="g-bar g-plan" style="left:44.5%;width:33.2%"><span class="bar-lbl">Altaf + Dipak</span></div></div></div>
-        <div class="g-sec"><div class="g-sec-name">SOM Module</div><div class="g-sep" style="display:flex;align-items:center;padding-left:8px;font-size:8px;color:#0080BF;font-style:italic;">↔ runs parallel with Carrier Board</div></div>
+        <div class="g-row"><div class="g-task">Firmware App</div><div class="g-track"><div class="g-bar g-plan" style="left:55.8%;width:22.3%"><span class="bar-lbl">Altaf + EDE-1</span></div></div></div>
+        <div class="g-sec"><div class="g-sec-name">SOM Module</div><div class="g-sep" style="display:flex;align-items:center;padding-left:8px;font-size:9px;color:#0080BF;font-style:italic;">↔ runs parallel with Carrier Board</div></div>
         <div class="g-row"><div class="g-task">Architecture &amp; Vendor Selection</div><div class="g-track"><div class="g-bar g-plan" style="left:66.8%;width:33.2%"><span class="bar-lbl">Anup + Singa</span></div></div></div>
-        <div class="g-sec"><div class="g-sec-name">Carrier Board</div><div class="g-sep" style="display:flex;align-items:center;padding-left:8px;font-size:8px;color:#0080BF;font-style:italic;">↔ runs parallel with SOM Module</div></div>
+        <div class="g-sec"><div class="g-sec-name">Carrier Board</div><div class="g-sep" style="display:flex;align-items:center;padding-left:8px;font-size:9px;color:#0080BF;font-style:italic;">↔ runs parallel with SOM Module</div></div>
         <div class="g-row"><div class="g-task">PCB Design &amp; Bring-up</div><div class="g-track"><div class="g-bar g-plan" style="left:66.8%;width:33.2%"><span class="bar-lbl">Sumit + Sahil</span></div></div></div>
+        <div class="g-row"><div class="g-task">Firmware</div><div class="g-track"><div class="g-bar g-plan" style="left:89.1%;width:10.9%"><span class="bar-lbl">Anup + Purva</span></div></div></div>
+        <div class="g-sec"><div class="g-sec-name">Wheelchair Robot</div><div class="g-sep"></div></div>
+        <div class="g-row"><div class="g-task">Project Kickoff &amp; Scope</div><div class="g-track"><div class="g-bar g-plan" style="left:55.8%;width:44.2%"><span class="bar-lbl">Altaf + Dipak · TBD</span></div></div></div>
+        <div class="g-row"><div class="g-task">Firmware App</div><div class="g-track"><div class="g-bar g-plan" style="left:66.8%;width:11.2%"><span class="bar-lbl">Purva + EDE-1</span></div></div></div>
       </div>
     </div>
     <div class="callout" style="margin-top:5px;">
-      <span style="display:inline-block;width:18px;height:8px;background:#94A3B8;border-radius:2px;vertical-align:middle;margin-right:3px"></span>Done &nbsp;
-      <span style="display:inline-block;width:18px;height:8px;background:#00AEEF;border-radius:2px;vertical-align:middle;margin-right:3px"></span>Active &nbsp;
-      <span style="display:inline-block;width:18px;height:8px;background:#BAE6FD;border:1px solid #7DD3FC;border-radius:2px;vertical-align:middle;margin-right:3px"></span>Planned &nbsp;&nbsp;
-      <strong>TBD:</strong> PPMT V6 Phase 2 &nbsp;&middot;&nbsp; Functional Safety Framework &nbsp;&middot;&nbsp; Carrier Board BIOS / Bootloader
+      <span style="display:inline-block;width:14px;height:8px;background:#94A3B8;border-radius:2px;vertical-align:middle;margin-right:3px"></span>Done &nbsp;
+      <span style="display:inline-block;width:14px;height:8px;background:#0fbbd8;border-radius:2px;vertical-align:middle;margin-right:3px"></span>Active &nbsp;
+      <span style="display:inline-block;width:14px;height:8px;background:#BAE6FD;border:1px solid #7DD3FC;border-radius:2px;vertical-align:middle;margin-right:3px"></span>Planned &nbsp;&nbsp;
+      <strong>TBD:</strong> PPMT V6 Phase 2 &nbsp;&middot;&nbsp; Functional Safety Framework &nbsp;&middot;&nbsp; Carrier Board BIOS / Bootloader &nbsp;&middot;&nbsp; Wheelchair Robot (Timeline TBD &middot; Altaf + Dipak)
     </div>
   </div>
-  <span class="pg">2 / 3</span>
+  <span class="pg">3 / 4</span>
 </section>
 
 
@@ -693,6 +751,7 @@
               <th style="width:8%">Exp</th><th style="width:14%">Timeline</th>
             </tr></thead>
             <tbody>
+              <tr><td><strong>Sr Engineer &mdash; Product Dev &#9733;</strong></td><td>Product Development &nbsp;&middot;&nbsp; New Vendor Development &nbsp;&middot;&nbsp; Value Engineering</td><td style="text-align:center">4&ndash;6 yr</td><td style="text-align:center">Q3 2026</td></tr>
               <tr><td>Sr Engineer &mdash; SOM</td><td>Intel/Qualcomm SOM firmware; BIOS/Bootloader bring-up</td><td style="text-align:center">6&ndash;8 yr</td><td style="text-align:center">+6 mo</td></tr>
               <tr><td>FuSa &amp; Cert Expert</td><td>ISO 3691-4 strategy &amp; certification programme architecture</td><td style="text-align:center">TBD</td><td style="text-align:center">Future</td></tr>
               <tr><td>Martin Schroder</td><td>Firmware arch review; Zephyr RTOS; Secure OTA &mdash; Swedish Embedded Group</td><td style="text-align:center">&mdash;</td><td style="text-align:center">Future</td></tr>
@@ -715,8 +774,8 @@
             <tr><td style="text-align:center;font-weight:800;color:#06B6D4">L1</td><td>EDE-1</td><td style="text-align:center">Entry Electronics Eng</td><td style="text-align:center">&mdash;</td><td style="text-align:center">1&ndash;2 yr</td><td>Sahil Khandare &#9733; &middot; EDE-1 (Ramkrushna) &#9733;</td></tr>
             <tr><td style="text-align:center;font-weight:800;color:#0EA5E9">L2</td><td>EDE-2</td><td style="text-align:center">Sub-system owner</td><td style="text-align:center">&mdash;</td><td style="text-align:center">2&ndash;4 yr</td><td><strong>Purva</strong> (SW) &middot; <strong>Dipak</strong> (Electrical)</td></tr>
             <tr><td style="text-align:center;font-weight:800;color:#3B82F6">L3</td><td>Sr Engineer</td><td style="text-align:center">Domain expert &middot; Architect</td><td style="text-align:center">&mdash;</td><td style="text-align:center">4&ndash;8 yr</td><td>&mdash;</td></tr>
-            <tr><td style="text-align:center;font-weight:800;color:#6366F1">L4</td><td>Tech Lead</td><td style="text-align:center">Technical direction</td><td style="text-align:center">PM / Project Mgmt</td><td style="text-align:center">8&ndash;12 yr</td><td><strong>Sumit</strong> (Core) &middot; <strong>Altaf</strong> (App)</td></tr>
-            <tr><td style="text-align:center;font-weight:800;color:#7C3AED">L4+</td><td>Sr Tech Lead</td><td style="text-align:center">Principal &middot; Arch. Review</td><td style="text-align:center">Cross-team Lead</td><td style="text-align:center">10&ndash;14 yr</td><td>&mdash;</td></tr>
+            <tr><td style="text-align:center;font-weight:800;color:#6366F1">L4</td><td>Tech Lead / Deputy Manager</td><td style="text-align:center">Technical direction</td><td style="text-align:center">PM / Project Mgmt</td><td style="text-align:center">8&ndash;12 yr</td><td><strong>Sumit</strong> (Core) &middot; <strong>Altaf</strong> (App)</td></tr>
+            <tr><td style="text-align:center;font-weight:800;color:#7C3AED">L4+</td><td>Sr Tech Lead / Manager</td><td style="text-align:center">Principal &middot; Arch. Review</td><td style="text-align:center">Cross-team Lead</td><td style="text-align:center">10&ndash;14 yr</td><td>&mdash;</td></tr>
             <tr><td style="text-align:center;font-weight:800;color:#8B5CF6">L5</td><td>Head of Dept</td><td style="text-align:center">&mdash;</td><td style="text-align:center">Strategy &middot; Hiring</td><td style="text-align:center">12+ yr</td><td><strong>Anup</strong> (Team Lead)</td></tr>
           </tbody>
         </table>
@@ -724,7 +783,7 @@
 
     </div>
   </div>
-  <span class="pg">3 / 3</span>
+  <span class="pg">4 / 4</span>
 </section>
 
 
@@ -735,11 +794,11 @@
     securityLevel: 'loose',
     theme: 'base',
     themeVariables: {
-      fontFamily: '"Segoe UI", Arial, sans-serif',
+      fontFamily: '"Avenir Next", "Avenir", Arial, sans-serif',
       fontSize: '15px',
       primaryColor: '#E0F4FD',
       primaryTextColor: '#005F87',
-      primaryBorderColor: '#00AEEF',
+      primaryBorderColor: '#0fbbd8',
       lineColor: '#888888',
       secondaryColor: '#F5F5F5',
       tertiaryColor: '#EFEFEF',
